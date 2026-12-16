@@ -1,0 +1,10 @@
+
+[scifact] 5183 docs, 300 queries
+  queries embedded in 5s
+  fixed     9356 chunks | naive 64.2 (633s) | late 66.1 (831s)
+  sentence  12388 chunks | naive 64.7 (773s) | late 65.2 (925s)
+
+nDCG@10 (%)        ours: naive   late  | paper: naive   late
+scifact    no chunking     63.9          |
+scifact    fixed           64.2   66.1  |    64.2   66.1
+scifact    sentence        64.7   65.2  |    64.7   65.2

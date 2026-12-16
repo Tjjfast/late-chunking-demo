@@ -1,0 +1,5 @@
+torch
+transformers>=4.40,<4.48
+numpy
+einops
+datasets
